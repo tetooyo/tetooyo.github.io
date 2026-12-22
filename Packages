@@ -1,0 +1,14 @@
+Package: com.tetooyo.springtomize3
+Name: Springtomize 3 For Free!
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Tetooyo
+Depends: mobilesubstrate
+Filename: debs/com.tetooyo.springtomize3.deb
+Size: 517272
+MD5sum: c4dbd53b8b747640516722a458b4b6e3
+SHA1: 43dc5b4b191969770fb8f7e5444783998bc43e95
+SHA256: 05a8f0753fc6eda643d1c9c93da2ec3e52c51e9fe6175207b976ad4293d7a9c0
+Section: Tweaks
+Description: Its free Springtomize 3 Tweak!
+Author: Tetooyo
