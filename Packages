@@ -12,3 +12,18 @@ SHA256: 05a8f0753fc6eda643d1c9c93da2ec3e52c51e9fe6175207b976ad4293d7a9c0
 Section: Tweaks
 Description: Its free Springtomize 3 Tweak!
 Author: Tetooyo
+
+Package: com.tetooyo.toprightcc
+Name: TopRightCC
+Version: 0.1
+Architecture: iphoneos-arm
+Maintainer: tetooyo
+Author: tetooyo
+Depends: mobilesubstrate
+Filename: debs/com.tetooyo.toprightcc.deb
+Size: 2822
+MD5sum: 6389c916d32f628eaa2a683e2d8f8cfa
+SHA1: 6f27c667fad99bedaefc2c17b97e576081c1c3c0
+SHA256: 4ad1ac58c10aaa09b03fb07eddf5e6c3b9199bbf92adc0cc84a083a3c85a422e
+Section: Tweaks
+Description: Opens Control Center from top-right corner on iPad (iOS 9)
