@@ -67,7 +67,7 @@ Maintainer: tetooyo
 Author: tetooyo
 Description: Floating rounded dock and Home Indicator bar for iPad (iOS 9)
 Filename: debs/com.tetooyo.moderndockbar_1.0.0_iphoneos-arm.deb
-Size: 6578
-MD5sum: 4b56e20e2a5f796b42656a8c4af34f13
-SHA1: 0d5786ed5c3b89410cf5485a7d79e795f97c290a
-SHA256: 1126eb3698622651131e980d5f16d6dc98d0ce65d28e1be9d101b79592ee6a63
+Size: 6574
+MD5sum: 33ed72bbf65ed684662b3201796244d1
+SHA1: 60e3743cbe778e00b8ffb2037228c214ec073b75
+SHA256: 782a87d11bfb9efd07b4f5b80905109582fda54525b216c7a8aac2458d3e32c8
