@@ -41,3 +41,18 @@ Size: 684298
 MD5sum: 76366f3568c10f2c61db09c0b12dae92
 SHA1: 56d4a0f490797aec4722b3ed7fded911401c8a81
 SHA256: cf9f091754d2936d5fe491a68c9828d77c6e0ae10b1b3e972fb1cf04798e84dd
+
+Package: com.tetooyo.nawawi40
+Name: 40 Hadiths An-Nawawi
+Version: 1.0.0
+Architecture: iphoneos-arm
+Depends: firmware (>= 7.0)
+Section: Utilities
+Maintainer: tetooyo
+Author: tetooyo
+Description: Offline 40 Hadiths of Imam An-Nawawi (Russian) for iOS 7+
+Filename: ./debs/com.tetooyo.nawawi40_1.0.0_iphoneos-arm.deb
+Size: 21294
+MD5sum: 1ea435ed6a533d2892b6ea853e9919de
+SHA1: 4847cdc7ac119d3123c7ed850c47b3ee81b7b63b
+SHA256: bb75030a192c03908cccbd82d296ea8b2a668cbd989ab0be8126b5647464cdb2
