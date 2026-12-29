@@ -27,3 +27,17 @@ SHA1: 6f27c667fad99bedaefc2c17b97e576081c1c3c0
 SHA256: 4ad1ac58c10aaa09b03fb07eddf5e6c3b9199bbf92adc0cc84a083a3c85a422e
 Section: Tweaks
 Description: Opens Control Center from top-right corner on iPad (iOS 9)
+
+Package: com.tetooyo.quranminimal
+Name: Quran Minimal
+Version: 1.0.0
+Architecture: iphoneos-arm
+Section: Utilities
+Maintainer: tetooyo
+Author: tetooyo
+Description: Minimal offline Quran app with Surah picker and Tajweed toggle for iPad (iOS 9.3.5)
+Filename: ./debs/com.tetooyo.quranminimal_1.0.0_iphoneos-arm.deb
+Size: 684298
+MD5sum: 76366f3568c10f2c61db09c0b12dae92
+SHA1: 56d4a0f490797aec4722b3ed7fded911401c8a81
+SHA256: cf9f091754d2936d5fe491a68c9828d77c6e0ae10b1b3e972fb1cf04798e84dd
