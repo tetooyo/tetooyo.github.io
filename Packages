@@ -59,15 +59,15 @@ SHA256: bb75030a192c03908cccbd82d296ea8b2a668cbd989ab0be8126b5647464cdb2
 
 Package: com.tetooyo.moderndockbar
 Name: ModernDockBar
-Version: 1.0.1
+Version: 1.0.2
 Architecture: iphoneos-arm
 Depends: mobilesubstrate, firmware (>= 9.0)
 Section: Tweaks
 Maintainer: tetooyo
 Author: tetooyo
 Description: Floating rounded dock and Home Indicator bar for iPad (iOS 9)
-Filename: debs/com.tetooyo.moderndockbar_1.0.1_iphoneos-arm.deb
-Size: 6574
-MD5sum: 33ed72bbf65ed684662b3201796244d1
-SHA1: 60e3743cbe778e00b8ffb2037228c214ec073b75
-SHA256: 782a87d11bfb9efd07b4f5b80905109582fda54525b216c7a8aac2458d3e32c8
+Filename: debs/com.tetooyo.moderndockbar_1.0.2_iphoneos-arm.deb
+Size: 7314
+MD5sum: 42c26c779ae37e59af1a4838daa3b182
+SHA1: 1c765cc00e019c32876f1b7944d01c0ae9a72fb6
+SHA256: fc046af068e0a65f89cf045d0252b39909f41fcf05b7709d5f406e24b08843da
