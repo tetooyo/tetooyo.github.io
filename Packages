@@ -74,15 +74,15 @@ SHA256: fc046af068e0a65f89cf045d0252b39909f41fcf05b7709d5f406e24b08843da
 
 Package: com.tetooyo.ipados15kit
 Name: iPadOS15Kit
-Version: 0.2.0
+Version: 0.3.0
 Architecture: iphoneos-arm
 Description: Complete iPadOS 15 style overhaul for iOS 9 iPad (Floating Dock, Home Bar, Rounded Folders & App Switcher Cards, Top-Right CC, Press Home Lock Screen, Rounded Banners/HUD/Alerts).
 Maintainer: tetooyo
 Author: tetooyo
 Section: Tweaks
 Depends: mobilesubstrate
-Filename: ./debs/com.local.pad15_0.2.0_iphoneos-arm.deb
-Size: 10830
-MD5sum: 8d3fe2f8586ebde9c7a9b96cecfeb508
-SHA1: aee32001047c9ffac807aacc15d73096c9a5f026
-SHA256: 99f7e29987deffa1497fb11bddd1b4e2db6498f4722f6fd9adf4634eb1a29422
+Filename: ./debs/com.local.pad15_0.3.0_iphoneos-arm.deb
+Size: 14236
+MD5sum: 021baad54561a4e9ec9b10872a348148
+SHA1: 13a6003f59a70e4e6db253dbfdd0f331ce6e5464
+SHA256: 4b8385c4eb3a2ab45dfbac0110945164ae35aa14c5a79c0130a01d3367edff1d
