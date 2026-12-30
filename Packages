@@ -81,8 +81,8 @@ Maintainer: tetooyo
 Author: tetooyo
 Section: Tweaks
 Depends: mobilesubstrate
-Filename: ./debs/com.tetooyo.ipados15kit_1.0.0_iphoneos-arm.deb
-Size: 17800
-MD5sum: 828dd26635295fe647968fe99ee4c075
-SHA1: 7ffc87d816096cf1e043406aa195b40aae036769
-SHA256: 370f5bcb812fd7542da6e349e9625f6fd570f45a59c7074726fd6476b30ed850
+Filename: ./debs/com.local.pad15_0.1.0_iphoneos-arm.deb
+Size: 10114
+MD5sum: b32a1d4a2b65a6cc9edb5c7339166946
+SHA1: 8f9ec04eaad1fee745b968996ea691f1fc207bca
+SHA256: 4f21dc49db049aa331f4695e8669315c1aab60f3737b80923c0f53a4d7f2febb
